@@ -31,5 +31,11 @@
         "spotify": "",
         "photo": "",
         "gift": ""
-    }
+    },
+    "game": {
+    "hearts": 4,
+    "playerSpeed": 5,
+    "showFootprints": true,
+    "showCounter": true
+}
 }
