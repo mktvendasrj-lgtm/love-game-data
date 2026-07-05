@@ -3,8 +3,13 @@
         "name": "Ana",
         "catName": "Mimi",
         "theme": "#ff6fa5",
-        "background": "flowers.jpg",
-        "music": "love.mp3"
+        "background": "flowers.jpg"
+    },
+
+    "game": {
+        "hearts": 4,
+        "playerSpeed": 5,
+        "showCounter": true
     },
 
     "messages": [
@@ -31,11 +36,5 @@
         "spotify": "",
         "photo": "",
         "gift": ""
-    },
-    "game": {
-    "hearts": 4,
-    "playerSpeed": 5,
-    "showFootprints": true,
-    "showCounter": true
-}
+    }
 }
