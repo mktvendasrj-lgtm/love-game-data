@@ -1,40 +1,32 @@
 {
-    "profile": {
-        "name": "Ana",
-        "catName": "Mimi",
-        "theme": "#ff6fa5",
-        "background": "flowers.jpg"
-    },
+  "profile": {
+    "name": "Rafa",
+    "catName": "Mimi",
+    "theme": "#ff6fa5"
+  },
 
-    "game": {
-        "hearts": 4,
-        "playerSpeed": 5,
-        "showCounter": true
-    },
+  "game": {
+    "startMessage": "Pronta pra uma surpresa? ❤️",
+    "safeZoneRadius": 120,
+    "heartCount": 5
+  },
 
-    "messages": [
-        {
-            "text": "Você tem um sorriso lindo ❤️"
-        },
-        {
-            "text": "Sempre fico feliz quando conversamos 😊"
-        },
-        {
-            "text": "Espero que esse joguinho esteja te divertindo 🐱"
-        },
-        {
-            "text": "Falta só mais um coração..."
-        }
-    ],
+  "messages": [
+    "Você tem um sorriso lindo ❤️",
+    "Eu gosto muito de falar com você 😊",
+    "Cada conversa contigo é especial ✨",
+    "Quase lá...",
+    "Último coração..."
+  ],
 
-    "final": {
-        "title": "Mensagem Especial",
-        "text": "Queria dizer que você é muito especial pra mim ❤️"
-    },
+  "final": {
+    "title": "Pra você ❤️",
+    "text": "Rafa, você é alguém muito especial pra mim ❤️"
+  },
 
-    "reward": {
-        "spotify": "",
-        "photo": "",
-        "gift": ""
-    }
+  "reward": {
+    "spotify": "",
+    "photo": "",
+    "gift": ""
+  }
 }
