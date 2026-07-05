@@ -8,10 +8,18 @@
     },
 
     "messages": [
-        "Você tem um sorriso lindo ❤️",
-        "Sempre fico feliz quando conversamos 😊",
-        "Espero que esse joguinho esteja te divertindo 🐱",
-        "Falta só mais um coração..."
+        {
+            "text": "Você tem um sorriso lindo ❤️"
+        },
+        {
+            "text": "Sempre fico feliz quando conversamos 😊"
+        },
+        {
+            "text": "Espero que esse joguinho esteja te divertindo 🐱"
+        },
+        {
+            "text": "Falta só mais um coração..."
+        }
     ],
 
     "final": {
