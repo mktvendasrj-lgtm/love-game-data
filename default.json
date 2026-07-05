@@ -1,1 +1,27 @@
-[]
+{
+    "profile": {
+        "name": "Ana",
+        "catName": "Mimi",
+        "theme": "#ff6fa5",
+        "background": "flowers.jpg",
+        "music": "love.mp3"
+    },
+
+    "messages": [
+        "Você tem um sorriso lindo ❤️",
+        "Sempre fico feliz quando conversamos 😊",
+        "Espero que esse joguinho esteja te divertindo 🐱",
+        "Falta só mais um coração..."
+    ],
+
+    "final": {
+        "title": "Mensagem Especial",
+        "text": "Queria dizer que você é muito especial pra mim ❤️"
+    },
+
+    "reward": {
+        "spotify": "",
+        "photo": "",
+        "gift": ""
+    }
+}
